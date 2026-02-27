@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-royal-blue: #002366;
+  --color-brand-pink: #FFCFF1;
+  --font-display: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-royal-blue font-display antialiased;
+  }
+}
+
+@layer utilities {
+  .tracking-widest-plus {
+    letter-spacing: 0.2em;
+  }
+}
